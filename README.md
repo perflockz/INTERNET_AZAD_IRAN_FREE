@@ -5,6 +5,8 @@
 
 ۱. تنظیمات مسیریابی و Port Forwarding:
 وارد پنل مدیریت مودم یا روتر خود شوید و ترافیک ورودی روی پورت‌های 40443 و 10808 را به آدرس IP محلی (Local IP) سیستم میزبانِ سرویس، ارجاع (Forward) دهید.
+<img width="695" height="311" alt="Screenshot 2026-05-20 135229" src="https://github.com/user-attachments/assets/fd889c71-f57b-42f7-82b1-95f607ac7c7c" />
+
 
 
 <img width="1154" height="954" alt="Screenshot 2026-05-20 133653" src="https://github.com/user-attachments/assets/78481d53-a176-487a-bee0-672f738f485b" />
